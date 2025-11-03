@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deneme</title>
+    <style>
+        .kalp{
+            position: relative;
+            margin: auto;
+            left: 47%;
+            margin-top: 250px;
+        }
+        .kalp::before, .kalp::after
+        {
+            position: absolute;
+            content:" ";
+
+            left:70px; top:0;
+    width: 70px;
+    height: 115px;
+    background: rgb(255, 82, 223);
+    -moz-border-radius: 50px 50px 0 0;
+    border-radius: 50px 50px 0 0;
+    -webkit-transform: rotate(-45deg);
+    -moz-transform: rotate(-45deg);
+    -ms-transform: rotate(-45deg);
+    -o-transform: rotate(-45deg);
+    transform: rotate(-45deg);
+    -webkit-transform-origin: 0 100%;
+    -moz-transform-origin: 0 100%;
+    -ms-transform-origin: 0 100%;
+        -o-transform-origin: 0 100%;
+        transform-origin: 0 100%;
+        }
+        .kalp:after{
+            left: 0; 
+    -webkit-transform: rotate(45deg); 
+    -moz-transform: rotate(45deg); 
+    -ms-transform: rotate(45deg); 
+    -o-transform: rotate(45deg);
+    transform: rotate(45deg);
+    -webkit-transform-origin: 100% 100%;
+    -moz-transform-origin: 100% 100%;
+    -ms-transform-origin: 100% 100%;
+    -o-transform-origin: 100% 100%;
+    transform-origin :100% 100%;
+    
+        }
+        
+        .alan{
+            background-color: azure;
+            animation-name: deneme;
+            animation-duration: 500ms;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease;
+
+        }
+        .spin{
+	
+	-moz-animation:mozmymove 17s infinite ease;
+	-webkit-animation:wkmymove 17s infinite ease;
+    
+}
+@keyframes mozmymove
+{
+0% {-moz-transform:translateZ(-100px) rotateX(33deg) rotateY(33deg);}
+
+50% {-moz-transform:translateZ(-100px) rotateX(393deg) rotateY(393deg);}
+
+100% {-moz-transform:translateZ(-100px) rotateX(753deg) rotateY(753deg);}
+}
+
+@-webkit-keyframes wkmymove 
+{
+0% {-webkit-transform:translateZ(-100px) rotateX(33deg) rotateY(33deg);}
+
+50% {-webkit-transform:translateZ(-100px) rotateX(393deg) rotateY(393deg);}
+
+100% {-webkit-transform:translateZ(-100px) rotateX(753deg) rotateY(753deg);}
+}
+
+        </style>
+</head>
+<body>
+    <div class="alan">
+        <div class="spin">
+            <div class="kalp"></div>
+            <div class="kalp2"></div>
+            <div class="kalp3"></div>
+        </div>
+        
+
+    </div>
+        /*basarılı*/
+</html>

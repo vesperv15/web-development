@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animasyon</title>
+    <style>
+        body
+        {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(98, 155, 205);
+            animation-name: ornk;
+            animation-duration: 4s;
+            animation:
+                ornk 4s infinite linear;
+            
+        }
+        @keyframes ornk
+        {
+            0% {background-color: aqua;}
+            25% {background-color: rgb(41, 66, 155);}
+            50% {background-color: rgb(15, 15, 110);}
+            75% {background-color: rgb(108, 56, 221);}
+            100% {background-color: rgba(0, 255, 255, 0.742);}
+        }
+        div
+        {
+            width: 600px;
+            height: 150px;
+            padding: 20px;
+    
+            position: absolute;
+            top: 57%;
+            left: 50%;
+            margin-left: -300px;
+            margin-top: -150px;
+            
+            background-color: rgba(255, 255, 255, 0.3);
+            -webkit-backdrop-filter: blur(18px);
+            backdrop-filter: blur(18px);
+            box-shadow: 0px 20px 18px rgba(0, 0, 0, 0.30);
+        }
+        h2 {
+    margin: 0; padding: 0;
+    position:absolute;
+    top: 50%; left: 50%;
+    transform:translate(-50%,-50%);
+    font-size: 6em; color:transparent;
+    text-transform:uppercase;
+}
+h2 span:nth-child(1){
+    position:absolute;
+    top:0; left:0; color: #000;
+    transition:0.5s;
+    clip-path: polygon(0 0, 100% 0, 100% 50%, 0 50%);
+    overflow:hidden;
+}
+h2:hover span:nth-child(1){
+    transform:translateY(-18px); 
+}
+h2 span:nth-child(2){
+    position:absolute;
+    top:0; left:0; color: #000;
+    transition:0.5s;
+    clip-path: polygon(0 50%, 100% 50%, 100% 100%, 0 100%);
+    overflow:hidden;
+}
+h2:hover span:nth-child(2){
+    transform:translateY(18px); 
+}
+h2 span:nth-child(3){
+    position:absolute;
+    top:50%; left: 0;
+    transform:translateY(-50%) scaleY(0);
+    width: 91%; color: #000;
+    background-color: rgba(255, 255, 255, 0.3);
+            -webkit-backdrop-filter: blur(18px);
+            backdrop-filter: blur(18px);
+            box-shadow: 0px 20px 18px rgba(0, 0, 0, 0.30);
+    animation-name: ornk1;
+            animation-duration: 4s;
+            animation:
+                ornk1 4s infinite linear;
+    font-size: 0.25em; font-weight: 500;
+    letter-spacing:0.7em;
+    text-align:center;
+    padding-left: 20px; margin-left: 5px;
+    transition:0.5s;
+}
+@keyframes ornk1
+{
+    0% {background-color: aqua;}
+            25% {background-color: rgb(41, 66, 155);}
+            50% {background-color: rgb(15, 15, 110);}
+            75% {background-color: rgb(108, 56, 221);}
+            100% {background-color: rgba(0, 255, 255, 0.742);}
+}
+h2:hover span:nth-child(3){
+    transform:translateY(-50%) scaleY(1);
+}
+    </style>
+</head>
+<body>
+    <div class="harkt">
+        <h2>
+            WELCOME
+        <span>Welcome</span>
+        <span>Welcome</span>
+        <span>
+            <form action="http://127.0.0.1:5500/index4.html">
+                <ul>
+                <li>Username:<input type="text" name="username"></li>
+                <li>Password:<input type="password" name="password"></li>
+                <li>Enter:<input type="submit"></li>
+                <li><input type="submit" name="forgt" value="forget me"></li>
+                </ul>
+            </form>
+        </span>
+        </h2>
+        
+        
+    </div>
+    
+</body>
+</html>
